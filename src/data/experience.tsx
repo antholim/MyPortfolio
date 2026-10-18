@@ -36,18 +36,21 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
     English: {
       title: "Software Developer Intern",
       company: "Shopify",
+      logo: "/logos/shopify.svg",
       date: "Jan 2027 – Apr 2027",
       incoming: true,
     },
     French: {
       title: "Stagiaire en développement logiciel",
       company: "Shopify",
+      logo: "/logos/shopify.svg",
       date: "Janv. 2027 – Avr. 2027",
       incoming: true,
     },
     Spanish: {
       title: "Pasante de Desarrollo de Software",
       company: "Shopify",
+      logo: "/logos/shopify.svg",
       date: "Ene. 2027 – Abr. 2027",
       incoming: true,
     },
