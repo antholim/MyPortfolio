@@ -3,7 +3,7 @@ import section from "../styles/section.module.css";
 import SectionHeader from "./SectionHeader";
 import CompanyLogo from "./CompanyLogo";
 import { LanguageProps } from "../types/props";
-import { experiences, Language, CURRENT_LABEL } from "../data/experience";
+import { experiences, Language, CURRENT_LABEL, INCOMING_LABEL } from "../data/experience";
 
 const HEADINGS: Record<Language, { label: string; heading: string; subtitle: string }> = {
   English: {
@@ -59,6 +59,12 @@ function Experience({ language }: LanguageProps): JSX.Element {
                       <span className={styles.current}>
                         <span className={styles.currentDot} aria-hidden="true" />
                         {CURRENT_LABEL[lang]}
+                      </span>
+                    )}
+                    {entry.incoming && (
+                      <span className={`${styles.current} ${styles.incoming}`}>
+                        <span className={styles.currentDot} aria-hidden="true" />
+                        {INCOMING_LABEL[lang]}
                       </span>
                     )}
                     <span className={styles.date}>{entry.date}</span>

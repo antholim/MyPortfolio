@@ -14,6 +14,7 @@ export interface ExperienceEntry {
   location?: string;
   date: string;
   current?: boolean;
+  incoming?: boolean;
   stack?: string[];
   bulletPoints?: string[];
 }
@@ -24,7 +25,33 @@ export const CURRENT_LABEL: Record<Language, string> = {
   Spanish: "Actual",
 };
 
+export const INCOMING_LABEL: Record<Language, string> = {
+  English: "Incoming",
+  French: "À venir",
+  Spanish: "Próximamente",
+};
+
 export const experiences: Record<Language, ExperienceEntry>[] = [
+  {
+    English: {
+      title: "Software Developer Intern",
+      company: "Shopify",
+      date: "Jan 2027 – Apr 2027",
+      incoming: true,
+    },
+    French: {
+      title: "Stagiaire en développement logiciel",
+      company: "Shopify",
+      date: "Janv. 2027 – Avr. 2027",
+      incoming: true,
+    },
+    Spanish: {
+      title: "Pasante de Desarrollo de Software",
+      company: "Shopify",
+      date: "Ene. 2027 – Abr. 2027",
+      incoming: true,
+    },
+  },
   {
     English: {
       title: "Software Developer Intern",
