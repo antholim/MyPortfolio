@@ -68,7 +68,6 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
       logo: "/logos/ibm.svg",
       location: "Montreal, QC",
       date: "Sept 2026 – Dec 2026",
-      current: true,
       stack: ["Python", "FastAPI", "JavaScript", "Java"],
       bulletPoints: [
         "Built a FastAPI server and CLI that run IBM Bob AI agents in parallel, each in an isolated context connected to the team's MCP server, to test a GraphRAG system for Honda end to end, cutting testing time by 90%.",
@@ -81,7 +80,6 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
       logo: "/logos/ibm.svg",
       location: "Montréal, QC",
       date: "Sept 2026 – Déc 2026",
-      current: true,
       stack: ["Python", "FastAPI", "JavaScript", "Java"],
       bulletPoints: [
         "Conçu un serveur FastAPI et une CLI exécutant en parallèle des agents IA IBM Bob, chacun isolé et relié au serveur MCP de l'équipe, pour tester de bout en bout un système GraphRAG pour Honda, réduisant le temps de test de 90 %.",
@@ -94,7 +92,6 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
       logo: "/logos/ibm.svg",
       location: "Montreal, QC",
       date: "Sept 2026 – Dic 2026",
-      current: true,
       stack: ["Python", "FastAPI", "JavaScript", "Java"],
       bulletPoints: [
         "Construyó un servidor FastAPI y una CLI que ejecutan agentes de IA IBM Bob en paralelo, cada uno en un contexto aislado conectado al servidor MCP del equipo, para probar de extremo a extremo un sistema GraphRAG para Honda, reduciendo el tiempo de pruebas en un 90 %.",
@@ -108,7 +105,6 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
       company: "LH Sales Consulting",
       location: "Montreal, QC",
       date: "Aug 2026 – Jan 2027",
-      current: true,
       stack: ["TypeScript", "LLM APIs", "MCP"],
       bulletPoints: [
         "Built an LLM-based candidate scoring tool that rates applicants from interview transcripts, CVs, and job descriptions, cutting screening time by 65%.",
@@ -119,7 +115,6 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
       company: "LH Sales Consulting",
       location: "Montréal, QC",
       date: "Août 2026 – Janv. 2027",
-      current: true,
       stack: ["TypeScript", "API de LLM", "MCP"],
       bulletPoints: [
         "Conçu un outil basé sur des LLM qui note les candidats à partir des transcriptions d'entrevues, CV et descriptions de poste, réduisant le temps de présélection de 65 %.",
@@ -130,7 +125,6 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
       company: "LH Sales Consulting",
       location: "Montreal, QC",
       date: "Ago. 2026 – Ene. 2027",
-      current: true,
       stack: ["TypeScript", "APIs de LLM", "MCP"],
       bulletPoints: [
         "Construyó una herramienta de evaluación de candidatos basada en LLM que califica postulantes a partir de transcripciones de entrevistas, CVs y descripciones de puesto, reduciendo el tiempo de preselección en un 65 %.",
