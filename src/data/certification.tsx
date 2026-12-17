@@ -11,6 +11,19 @@ export interface Certification {
 
 export const CERTIFICATIONS: Certification[] = [
   {
+    title: "SQL and PostgreSQL: The Complete Developer's Guide",
+    issuer: "Udemy",
+    year: "2026",
+    completed: true,
+    description:
+      "Relational database design, complex SQL queries, joins, CTEs, indexing, query performance tuning, transactions, and schema migrations in PostgreSQL.",
+    description_fr:
+      "Conception de bases de données relationnelles, requêtes SQL complexes, jointures, CTE, indexation, optimisation de requêtes, transactions et migrations de schémas avec PostgreSQL.",
+    description_es:
+      "Diseño de bases de datos relacionales, consultas SQL complejas, joins, CTEs, indexación, optimización de consultas, transacciones y migraciones de esquemas en PostgreSQL.",
+    link: "https://www.udemy.com/certificate/UC-a773d047-7db2-4e55-b1b2-b3957a957306/",
+  },
+  {
     title: "Docker for the Absolute Beginner: Hands On",
     issuer: "Udemy",
     year: "2024",

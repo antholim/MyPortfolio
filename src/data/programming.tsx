@@ -9,9 +9,10 @@ export const LANGUAGES: Tool[] = [
   { name: "Java", icon: <i className="devicon-java-plain colored"></i> },
   { name: "Kotlin", icon: <i className="devicon-kotlin-plain colored"></i> },
   { name: "C#", icon: <i className="devicon-csharp-plain colored"></i> },
+  { name: "Python", icon: <i className="devicon-python-plain colored"></i> },
   { name: "TypeScript", icon: <i className="devicon-typescript-plain colored"></i> },
   { name: "JavaScript", icon: <i className="devicon-javascript-plain colored"></i> },
-  { name: "Python", icon: <i className="devicon-python-plain colored"></i> },
+  { name: "SQL" },
   { name: "HTML", icon: <i className="devicon-html5-plain colored"></i> },
   { name: "CSS", icon: <i className="devicon-css3-plain colored"></i> },
 ];
@@ -20,15 +21,20 @@ export const AI_LLM: Tool[] = [
   { name: "Generative AI" },
   { name: "Large Language Models" },
   { name: "Retrieval-Augmented Generation" },
+  { name: "MCP" },
+  { name: "Synthetic Data Generation" },
   { name: "Prompt Engineering" },
   { name: "Apache Beam" },
   { name: "TensorFlow", icon: <i className="devicon-tensorflow-original colored"></i> },
+  { name: "Pandas", icon: <i className="devicon-pandas-plain colored"></i> },
 ];
 
 export const FRAMEWORKS: Tool[] = [
+  { name: "Spring Boot", icon: <i className="devicon-spring-plain colored"></i> },
+  { name: ".NET", icon: <i className="devicon-dot-net-plain colored"></i> },
+  { name: "FastAPI", icon: <i className="devicon-fastapi-plain colored"></i> },
   { name: "React", icon: <i className="devicon-react-plain colored"></i> },
   { name: "React Native", icon: <i className="devicon-react-plain colored"></i> },
-  { name: "Spring Boot", icon: <i className="devicon-spring-plain colored"></i> },
   { name: "Node.js", icon: <i className="devicon-nodejs-plain colored"></i> },
   { name: "Express", icon: <i className="devicon-express-original colored"></i> },
   { name: "Android", icon: <i className="devicon-android-plain colored"></i> },
@@ -38,12 +44,15 @@ export const DATA_INFRA: Tool[] = [
   { name: "PostgreSQL", icon: <i className="devicon-postgresql-plain colored"></i> },
   { name: "MySQL", icon: <i className="devicon-mysql-plain colored"></i> },
   { name: "MongoDB", icon: <i className="devicon-mongodb-plain colored"></i> },
+  { name: "Redis", icon: <i className="devicon-redis-plain colored"></i> },
   { name: "CosmosDB", icon: <i className="devicon-azure-plain colored"></i> },
+  { name: "Apache Pulsar", icon: <i className="devicon-apache-plain colored"></i> },
   { name: "Azure", icon: <i className="devicon-azure-plain colored"></i> },
+  { name: "AWS", icon: <i className="devicon-amazonwebservices-plain-wordmark colored"></i> },
   { name: "Docker", icon: <i className="devicon-docker-plain colored"></i> },
   { name: "Terraform", icon: <i className="devicon-terraform-plain colored"></i> },
-  { name: "Pulsar", icon: <i className="devicon-apache-plain colored"></i> },
   { name: "REST APIs" },
+  { name: "Microservices" },
 ];
 
 export const TOOLS: Tool[] = [

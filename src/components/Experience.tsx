@@ -9,18 +9,20 @@ const HEADINGS: Record<Language, { label: string; heading: string; subtitle: str
   English: {
     label: "Experience",
     heading: "Where I've built things",
-    subtitle: "Four internships and a teaching role, shipping systems that run in production.",
+    subtitle:
+      "Five internships, part-time consulting, and a teaching role, shipping systems that run in production.",
   },
   French: {
     label: "Expérience",
     heading: "Où j'ai bâti des choses",
     subtitle:
-      "Quatre stages et un rôle d'enseignement, à livrer des systèmes qui tournent en production.",
+      "Cinq stages, de la consultation à temps partiel et un rôle d'enseignement, à livrer des systèmes qui tournent en production.",
   },
   Spanish: {
     label: "Experiencia",
     heading: "Dónde he construido",
-    subtitle: "Cuatro pasantías y un rol docente, entregando sistemas que corren en producción.",
+    subtitle:
+      "Cinco pasantías, consultoría a tiempo parcial y un rol docente, entregando sistemas que corren en producción.",
   },
 };
 

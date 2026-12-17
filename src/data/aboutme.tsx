@@ -20,8 +20,8 @@ export const ABOUT: Record<"English" | "French" | "Spanish", AboutContent> = {
     tagline:
       "Building the data pipelines that make large-model inference cheap, and the systems that keep it honest.",
     description:
-      "I'm Anthony Lim, a software engineering student at Concordia (Co-op, GPA 3.62), currently a software developer intern at IBM Consulting in Montreal, and joining Shopify this winter. This past summer I worked on Google Workspace's AI Safety team, where I built an Apache Beam pipeline for bulk Gemini inference and generated synthetic training data to sharpen a prompt-injection detector. Before that, a year at Intelcom (Dragonfly) shipping Kotlin Android apps to 20+ warehouse sorting stations and the C# microservices behind them. I like the problems where the model is only half the work and the pipeline is the other half.",
-    now: "IBM Consulting, Montreal",
+      "I'm Anthony Lim, a software engineering student at Concordia (Co-op, GPA 3.62), currently interning at IBM, consulting part-time at LH Sales Consulting, and joining Shopify's Product Sourcing team this winter. At IBM I built a parallel AI-agent testing platform over FastAPI and MCP and a query-routing classifier that cut LLM token costs by 40%. Previously, I worked on Google Workspace's AI Safety team on Apache Beam pipelines for bulk Gemini inference and synthetic data, and spent a year at Intelcom (Dragonfly) shipping Kotlin Android apps and event-driven C# microservices across 20+ sorting stations. I like the problems where the model is only half the work and the pipeline is the other half.",
+    now: "IBM, Montreal",
     nowLabel: "Now",
     portraitCaption: "Anthony Lim, Montreal, QC",
     ctaPrimary: "antho.lim44@gmail.com",
@@ -35,8 +35,8 @@ export const ABOUT: Record<"English" | "French" | "Spanish", AboutContent> = {
     tagline:
       "Bâtir les pipelines de données qui rendent l'inférence des grands modèles abordable, et les systèmes qui la gardent fiable.",
     description:
-      "Je suis Anthony Lim, étudiant en génie logiciel à Concordia (Co-op, moyenne 3,62), présentement stagiaire en développement logiciel chez IBM Consulting à Montréal, et je me joindrai à Shopify cet hiver. L'été dernier, j'ai travaillé au sein de l'équipe sécurité IA de Google Workspace, où j'ai bâti un pipeline Apache Beam pour l'inférence Gemini en lot et généré des données synthétiques pour affiner un détecteur d'injection de prompt. Avant cela, un an chez Intelcom (Dragonfly) à livrer des applications Android en Kotlin dans plus de 20 stations de tri et les microservices C# qui les soutiennent. J'aime les problèmes où le modèle n'est que la moitié du travail et le pipeline en est l'autre moitié.",
-    now: "IBM Consulting, Montréal",
+      "Je suis Anthony Lim, étudiant en génie logiciel à Concordia (Co-op, moyenne 3,62), présentement stagiaire chez IBM, consultant à temps partiel chez LH Sales Consulting, et je me joindrai à l'équipe Product Sourcing de Shopify cet hiver. Chez IBM, j'ai conçu une plateforme de test d'agents IA en parallèle sur FastAPI et MCP ainsi qu'un classificateur de routage qui a réduit les coûts en jetons LLM de 40 %. Auparavant, j'ai travaillé au sein de l'équipe sécurité IA de Google Workspace sur des pipelines Apache Beam pour l'inférence Gemini en masse et les données synthétiques, et passé un an chez Intelcom (Dragonfly) à livrer des applications Android en Kotlin et des microservices C# événementiels dans 20+ postes de tri. J'aime les problèmes où le modèle n'est que la moitié du travail et le pipeline en est l'autre moitié.",
+    now: "IBM, Montréal",
     nowLabel: "Présentement",
     portraitCaption: "Anthony Lim, Montréal, QC",
     ctaPrimary: "antho.lim44@gmail.com",
@@ -50,8 +50,8 @@ export const ABOUT: Record<"English" | "French" | "Spanish", AboutContent> = {
     tagline:
       "Construyendo los pipelines de datos que abaratan la inferencia de modelos grandes, y los sistemas que la mantienen fiable.",
     description:
-      "Soy Anthony Lim, estudiante de ingeniería de software en Concordia (Co-op, GPA 3.62), actualmente pasante de desarrollo de software en IBM Consulting en Montreal, y me uniré a Shopify este invierno. El verano pasado trabajé en el equipo de Seguridad de IA de Google Workspace, donde construí un pipeline de Apache Beam para inferencia masiva con Gemini y generé datos sintéticos para afinar un detector de inyección de prompts. Antes de eso, un año en Intelcom (Dragonfly) desarrollando aplicaciones Android en Kotlin para más de 20 estaciones de clasificación y los microservicios en C# detrás de ellas.",
-    now: "IBM Consulting, Montreal",
+      "Soy Anthony Lim, estudiante de ingeniería de software en Concordia (Co-op, GPA 3.62), actualmente pasante en IBM, consultor a tiempo parcial en LH Sales Consulting, y me uniré al equipo de Product Sourcing de Shopify este invierno. En IBM construí una plataforma paralela de pruebas con agentes de IA sobre FastAPI y MCP y un clasificador de enrutamiento que redujo los costos de tokens LLM en un 40 %. Antes trabajé en el equipo de Seguridad de IA de Google Workspace en pipelines de Apache Beam para inferencia masiva con Gemini y datos sintéticos, y pasé un año en Intelcom (Dragonfly) desarrollando apps Android en Kotlin y microservicios en C# orientados a eventos para más de 20 estaciones de clasificación.",
+    now: "IBM, Montreal",
     nowLabel: "Ahora",
     portraitCaption: "Anthony Lim, Montreal, QC",
     ctaPrimary: "antho.lim44@gmail.com",
