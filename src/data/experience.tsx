@@ -101,38 +101,6 @@ export const experiences: Record<Language, ExperienceEntry>[] = [
   },
   {
     English: {
-      title: "Software Developer Consultant (Part-time)",
-      company: "LH Sales Consulting",
-      location: "Montreal, QC",
-      date: "Aug 2026 – Jan 2027",
-      stack: ["TypeScript", "LLM APIs", "MCP"],
-      bulletPoints: [
-        "Built an LLM-based candidate scoring tool that rates applicants from interview transcripts, CVs, and job descriptions, cutting screening time by 65%.",
-      ],
-    },
-    French: {
-      title: "Consultant en logiciel (temps partiel)",
-      company: "LH Sales Consulting",
-      location: "Montréal, QC",
-      date: "Août 2026 – Janv. 2027",
-      stack: ["TypeScript", "API de LLM", "MCP"],
-      bulletPoints: [
-        "Conçu un outil basé sur des LLM qui note les candidats à partir des transcriptions d'entrevues, CV et descriptions de poste, réduisant le temps de présélection de 65 %.",
-      ],
-    },
-    Spanish: {
-      title: "Consultor de Desarrollo de Software (Tiempo parcial)",
-      company: "LH Sales Consulting",
-      location: "Montreal, QC",
-      date: "Ago. 2026 – Ene. 2027",
-      stack: ["TypeScript", "APIs de LLM", "MCP"],
-      bulletPoints: [
-        "Construyó una herramienta de evaluación de candidatos basada en LLM que califica postulantes a partir de transcripciones de entrevistas, CVs y descripciones de puesto, reduciendo el tiempo de preselección en un 65 %.",
-      ],
-    },
-  },
-  {
-    English: {
       title: "Software Developer Intern",
       company: "Google",
       logo: "/logos/google.png",
